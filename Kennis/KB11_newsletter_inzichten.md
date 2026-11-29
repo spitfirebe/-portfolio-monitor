@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 29/11/2026 | Is dit echt?! | Slegers newsletter |
 | 28/11/2026 | Dirty Thirty in Vegas? | Slegers newsletter |
 | 27/11/2026 | 🔔 Black Friday! | Slegers newsletter |
 | 22/11/2026 | Zo bouw je een portefeuille met 10 holdings | Slegers newsletter |
@@ -5891,6 +5892,55 @@ Een korting van €100.
 Een gratis jaarabonnement op Compounding Dividends
 Normaal kost een abonnement €399 per jaar.
 Vandaag betaal je maar €299.
+Word dan vandaag lid van De Kwaliteitsbelegger en profiteer van deze voordelen:
+📈 Mijn persoonlijke Portefeuille
+✍️ Drie analyses per week
+📚 Het volledige archief met alle artikels
+🔎 Complete analyses over topbedrijven
+📖 Exclusieve toegang tot hoofdstuk 1 van mijn nieuwe boek
+En daar bovenop krijg je deze exclusieve bonussen:
+En daar bovenop ontvang je ook nog eens dit:
+💸 Extra €100 korting: Je betaalt dus maar €299 in plaats van €399
+🛡️ Zonder risico proberen: Niet tevreden? Laat het ons weten binnen de 90 dagen en je ontvangt je geld integraal terug
+💶 Een jaar gratis toegang tot Compounding Dividends
+Durf te investeren in jezelf.
+Waar wacht je nog op?
+Deze actie is er alleen voor de eerste 50 mensen.
+Zo werkt het:
+Kies een jaarabonnement via deze link [  ]
+Je krijgt meteen toegang tot onze Portefeuille
+Niet tevreden? Mail ons binnen 90 dagen op support@compoundingquality.net [ mailto:support@compoundingquality.net ] en je krijgt je geld terug
+Beleggen in de beste bedrijven ter wereld
+Pieter
+PS Wacht niet te lang. Word Partner voor €299. Je kan het helemaal risicoloos uitproberen. [  niet te lang. Op = op. Word Founding Partner voor $399. Je kunt het helemaal veilig uitproberen. ]
+Disclaimer
+Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
+
+---
+
+## Is dit echt?!
+**Datum:** 29/11/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Ik heb wat te vieren deze dagen:
+🛍️ Het is Black Friday 
+🎂 Ik word vandaag 30 jaar
+🌟 Momenteel ben ik in Las Vegas voor een conferentie en om mijn verjaardag te vieren
+Het feit dat ik vandaag 30 jaar word doet me iets beseffen…
+… Vandaag ben je waarschijnlijk rijker dan je ooit nog zal zijn.
+Hoe dat komt? Over 25 jaar zou je al je geld willen weggeven om weer zo jong te zijn als vandaag.
+Vergeet dat nooit.
+Maar dat betekent niet dat je geen slimme keuzes kan maken met je geld.
+Kijk maar naar deze tabel. Het is een overzicht van de beleggingen van mijn ouders:
+Elke maand iets opzij zetten en héél lang volhouden.
+Zo bouw je een mooi vermogen op voor jezelf en jouw gezin.
+Omdat ik het belangrijk vind om te delen, geef ik je iets bijzonders.
+Een PDF met 555 pagina’s aan beleggingsonderzoek. Gratis te downloaden:
+🎁 Nog een extraatje
+Wil je blijven groeien als belegger? (wat mij betreft de basis voor een goed leven.)
 Word dan vandaag lid van De Kwaliteitsbelegger en profiteer van deze voordelen:
 📈 Mijn persoonlijke Portefeuille
 ✍️ Drie analyses per week
