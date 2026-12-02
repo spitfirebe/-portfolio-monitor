@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 01/12/2026 | Lessen uit mijn eerste 30 jaar | Slegers newsletter |
 | 29/11/2026 | Is dit echt?! | Slegers newsletter |
 | 28/11/2026 | Dirty Thirty in Vegas? | Slegers newsletter |
 | 27/11/2026 | 🔔 Black Friday! | Slegers newsletter |
@@ -5964,3 +5965,65 @@ Pieter
 PS Wacht niet te lang. Word Partner voor €299. Je kan het helemaal risicoloos uitproberen. [  niet te lang. Op = op. Word Founding Partner voor $399. Je kunt het helemaal veilig uitproberen. ]
 Disclaimer
 Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
+
+---
+
+## Lessen uit mijn eerste 30 jaar
+**Datum:** 01/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Deze week word ik 30 jaar.
+Een perfect moment om even stil te staan en uit te zoomen.
+Vandaag deel ik een paar lessen die ik leerde over het leven, ondernemen en beleggen.
+De voorbije jaren
+De voorbije jaren waren gek.
+Stel dat je mij een paar jaar geleden had verteld waar ik vandaag zou staan… 
+Dan had ik gezegd dat je ‘ze zag vliegen’.
+Ik wilde altijd miljonair worden. Dat is intussen gelukt.
+Ik las meer dan 200 boeken in de voorbije drie jaar.
+Ik groeide enorm als persoon, belegger en ondernemer.
+Ik breng steeds meer tijd door in de Verenigde Staten.
+Ik leerde mijn geweldige vriendin kennen. Ze is een Amerikaanse topdokter gespecialiseerd in blessures van NFL en NBA-spelers.
+Maar wat heb ik hier nu allemaal uit geleerd?
+En hoe wil ik de volgende 30 jaar van mijn leven leven?
+Tijd om even achterover te leunen, na te denken en terug te blikken.
+Maakt geld je gelukkig?
+Ik ben eerlijk met jou.
+Ik wilde altijd al miljonair worden. Daar was ik enorm mee bezig. En waarschijnlijk ben ik dat nog steeds.
+Maar weet je wat ik voelde toen ik dat doel haalde?
+Helemaal niets.
+Een doel halen voelt vaak minder goed dan je denkt.
+Je bent nog altijd dezelfde persoon als je ‘s ochtends wakker wordt.
+Bij mij gebeurde hetzelfde als bij zoveel anderen: tegen de tijd dat je een doel bijna haalt, heb je de lat alweer hoger gelegd.
+Het gevolg?
+Je stond nooit echt stil bij het traject dat je al hebt afgelegd.
+Welke les kan jij hieruit trekken?
+Zeg jij soms dingen zoals:
+“Als ik X haal, dan ga ik gelukkiger zijn”
+“Als ik Y haal, dan focus ik meer op mijn gezondheid en mijn gezin.”
+...
+Weet dan dat je een grote denkfout maakt.
+Zulke zinnen zijn hol. Ze komen bijna nooit uit.
+Je moet vooral genieten van het proces.
+Het doet mij sterk denken aan het verhaal van de Mexicaanse visser en de zakenbankier:
+Het verhaal van de Mexicaanse visser.
+Een Amerikaanse zakenbankier stond op de pier van een klein Mexicaans kustdorpje. Toen legde een bootje aan met maar één visser aan boord. In het bootje lagen een paar grote tonijnen.
+De Amerikaan gaf de Mexicaan een compliment over zijn mooie vis en vroeg hoe lang het duurde om die te vangen.
+De Mexicaan antwoordde:
+“Maar heel even.”
+Daarop vroeg de Amerikaan waarom hij niet langer op zee bleef om meer vis te vangen.
+De Mexicaan zei dat hij genoeg had voor wat zijn gezin nodig had.
+De Amerikaan vroeg:
+“Maar wat doe je dan met de rest van je tijd?”
+De Mexicaanse visser antwoordde:
+“Ik slaap lang uit, vis een beetje, speel met mijn kinderen, doe een siësta met mijn vrouw Maria en wandel elke avond naar het dorp. Daar drink ik wat wijn en speel ik gitaar met mijn vrienden. Ik heb een vol en druk leven.”
+De Amerikaan lachte.
+“Ik heb een MBA van Harvard. Ik kan je helpen.
+Je moet meer tijd besteden aan vissen. Met het geld dat je verdient, koop je een grotere boot.
+Met het geld van die grotere boot koop je er nog een paar. Zo bouw je stap voor stap een hele vloot vissersboten uit.
+In plaats van je v
+
+*[Volledige tekst beschikbaar via Substack]*
