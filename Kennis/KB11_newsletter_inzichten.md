@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 03/12/2026 | Bedankt, Warren Buffett | Slegers newsletter |
 | 01/12/2026 | Lessen uit mijn eerste 30 jaar | Slegers newsletter |
 | 29/11/2026 | Is dit echt?! | Slegers newsletter |
 | 28/11/2026 | Dirty Thirty in Vegas? | Slegers newsletter |
@@ -6025,5 +6026,54 @@ De Amerikaan lachte.
 Je moet meer tijd besteden aan vissen. Met het geld dat je verdient, koop je een grotere boot.
 Met het geld van die grotere boot koop je er nog een paar. Zo bouw je stap voor stap een hele vloot vissersboten uit.
 In plaats van je v
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Bedankt, Warren Buffett
+**Datum:** 03/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Vandaag moeten we helaas met droevig nieuws beginnen.
+Eergisteren overleed Warren Buffett.
+Hij werd 96 jaar.
+Je kan hem gerust de beste belegger ter wereld noemen:
+Wie €1 belegde in Berkshire Hathaway, zag die uitgroeien tot €61.000.
+Zelfs als je 99% van zijn rendement weghaalde, deed hij het nog altijd beter dan de markt.
+Warren Buffett geeft (bijna) zijn volledige vermogen weg aan goede doelen.
+Waarschijnlijk had niemand ter wereld een grotere impact op mijn beleggersleven als Warren Buffett.
+Ik ging al vier keer naar de aandeelhoudersvergadering van Berkshire.
+Volgend jaar ga ik opnieuw, als eerbetoon aan Warren.
+De laatste officiële boodschap van hem?
+Zijn zeer recente Thanksgiving-brief:
+Op 1 december publiceerde Greg Abel deze brief op de website van Berkshire:
+Dus ja …
+Vandaag is een droevige dag voor iedereen die van beleggen houdt.
+Ik heb Warren altijd als een echt voorbeeld gezien.
+En ik ben zeker niet de enige.
+Niet voor niets heet de AGM van Berkshire ‘The Woodstock of Capitalism’.
+Ik begon De Kwaliteitsbelegger in een klein kamertje bij mijn ouders thuis, met het rode logo van Warren Buffett.
+Dat bracht me uiteindelijk in de problemen. Je kan het in het boek van De Kwaliteitsbelegger lezen.
+Later las ik maandenlang alles wat Warren ooit zei en schreef: 5.000 pagina’s.
+Ik vatte alles samen in een gratis e-book. Je kan het hier [  ] downloaden.
+Mijn 100 favoriete citaten
+Dit zijn mijn 100 favoriete citaten van Warren Buffett:
+Regel nummer 1: verlies nooit geld. Regel nummer 2: vergeet nooit regel nummer 1.
+Spreiding beschermt je tegen onwetendheid. Voor wie weet wat hij doet, heeft het heel weinig zin.
+Neem jaarresultaten niet te serieus. Kijk liever naar gemiddelden over vier of vijf jaar.
+Bij beleggen draait alles om goede aandelen kopen op goede momenten. En ze houden zolang het goede bedrijven blijven.
+Het Amerikaanse bedrijfsleven, en dus ook een mandje aandelen, zal de komende jaren vrijwel zeker veel meer waard zijn.
+Gedraag je als belegger alsof je voor je hele leven één kaart hebt met maar twintig gaatjes om te knippen.
+Wat we vooral doen met managers? We zoeken de .400-hitters, en we vertellen hen niet hoe ze moeten slaan.
+De belangrijkste eigenschap van een belegger is temperament, niet intelligentie. Je hebt een temperament nodig dat geen groot plezier haalt uit meelopen met de massa, en ook niet uit ingaan tegen de massa.
+Bitcoin heeft helemaal geen unieke waarde.
+Koop een aandeel zoals je een huis koopt. Begrijp het en vind het zo goed dat je het graag bezit, ook als er geen beurs zou bestaan.
+De komende jaren brengen af en toe grote koersdalingen, zelfs paniek, die vrijwel alle aandelen raken. Niemand kan je vertellen wanneer die klappen komen.
+Ik vind het belangrijk om bijna elke dag veel tijd te nemen om gewoon te zitten en na te denken. Dat is heel ongewoon in het Amerikaanse bedrijfsleven.
+Koop bedrijven met een lange geschiedenis van winstgevendheid en een dominante posit
 
 *[Volledige tekst beschikbaar via Substack]*
