@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 05/12/2026 | 🎙️Lezing: Beleggen in monopolies | Slegers newsletter |
 | 03/12/2026 | Bedankt, Warren Buffett | Slegers newsletter |
 | 01/12/2026 | Lessen uit mijn eerste 30 jaar | Slegers newsletter |
 | 29/11/2026 | Is dit echt?! | Slegers newsletter |
@@ -6077,3 +6078,40 @@ Ik vind het belangrijk om bijna elke dag veel tijd te nemen om gewoon te zitten 
 Koop bedrijven met een lange geschiedenis van winstgevendheid en een dominante posit
 
 *[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 🎙️Lezing: Beleggen in monopolies
+**Datum:** 05/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Wat hebben beurzen, ratingbureaus en spoorwegen gemeen?
+Je kan ze heel moeilijk vervangen.
+Hun klanten kunnen gewoon niet om hen heen.
+Dat noemen we een moat: een duurzaam concurrentievoordeel.
+En dat is precies het soort bedrijf waar we bij De Kwaliteitsbelegger dol op zijn.
+Vandaag heb ik een speciale uitnodiging voor jou.
+Samen met Tema ETFs organiseer ik een gratis live lezing over kwaliteitsbeleggen.
+Let op: deze lezing is in het Engels.
+🗓️ Wanneer: dinsdag 8 december 2026 om 10.00 uur PT / 19.00 uur CET
+💻 Waar: online, volledig gratis
+🎯 Onderwerp: de TOLL ETF en beleggen in bedrijven met een duurzame moat
+Wat leer je?
+🏰 Wat een moat echt duurzaam maakt (en waarom niet elke moat even sterk is)
+🔎 Hoe Tema de bedrijven in TOLL kiest
+🚂 Welke soorten bedrijven in de portefeuille terechtkomen, en waarom
+💬 Jouw vragen, live beantwoord
+Let op: deze lezing is in het Engels.
+Kan je er niet live bij zijn?
+Geen probleem.
+Schrijf je toch in en je krijgt achteraf de opname.
+Ik hoop je daar te zien!
+PS TOLL is één van de best presterende kwaliteits-ETF’s van dit jaar.
+Je kan je hier [  ] inschrijven voor de lezing.
+Beleggen in de beste bedrijven ter wereld
+Pieter
+Disclaimer
+Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
