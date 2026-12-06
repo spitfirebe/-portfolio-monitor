@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 06/12/2026 | De koopjes van de maand | Slegers newsletter |
 | 05/12/2026 | 🎙️Lezing: Beleggen in monopolies | Slegers newsletter |
 | 03/12/2026 | Bedankt, Warren Buffett | Slegers newsletter |
 | 01/12/2026 | Lessen uit mijn eerste 30 jaar | Slegers newsletter |
@@ -6115,3 +6116,73 @@ Beleggen in de beste bedrijven ter wereld
 Pieter
 Disclaimer
 Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
+
+---
+
+## De koopjes van de maand
+**Datum:** 06/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Zoals elke maand krijg je een update over onze Best Buys van de maand.
+Wat gebeurt er op de beurs?
+En wat zijn onze favoriete aandelen?
+Laten we je vandaag inspireren.
+November 2026
+Vorige maand daalde de S&P 500 met 2,7%:
+Volgens de Fear & Greed Index [  ] zijn beleggers vandaag ‘Fearful’:
+Een week geleden stond de index nog op 10: Extreme Fear.
+De S&P 500 was de laatste tijd heel volatiel.
+Best & Worst Performers
+In dit overzicht zie je de beste en slechtste presteerders uit ons beleggingsuniversum.
+Worst performers
+Hoe goedkoper we geweldige bedrijven kunnen kopen, hoe beter.
+Dit zijn de slechtste presteerders van de afgelopen maand:
+Best performers
+Deze aandelen deden het goed in de afgelopen maand:
+Ubiquiti ($UI) doet het geweldig.
+Het bedrijf publiceerde in november recordresultaten.
+Spotlight: Hermès ($RMS.PA)
+Hoe verdient het bedrijf geld?
+Hermès ontwerpt, maakt en verkoopt ultraluxeproducten. Ze zijn één van de puurste luxespelers in kleding en accessoires.
+Denk bij Hermès aan handgemaakte lederen tassen zoals de Birkin en de Kelly, zijden sjaals, kleding, parfum, horloges en juwelen.
+In 1837 begon Hermès in Parijs als maker van tuigen voor paarden.
+Daarom heet de grootste divisie nog altijd Leather Goods & Saddlery.
+Het afgelopen decennium groeide de omzet met 13,3% per jaar, en de Earnings Per Share (de winst per aandeel) met 17,0% per jaar:
+Waarom is het een interessant bedrijf?
+Hermès heeft een ongelooflijke prijszettingsmacht.
+Je kan niet zomaar een winkel binnenstappen en een Birkin kopen.
+Hermès houdt zijn bekendste tassen bewust schaars.
+De vraag is altijd groter dan het aanbod.
+Daardoor kan Hermès zijn prijzen verhogen zonder klanten te verliezen.
+Zelfs tweedehands tassen blijven duur.
+Want je kan een vakman niet kopiëren.
+Elke Birkin en Kelly wordt met de hand gemaakt in de eigen ateliers van Hermès in Frankrijk.
+Eén vakman. Eén tas. Van begin tot einde.
+Het duurt jaren om zo’n vakman op te leiden.
+Je kan ze niet kopen. Je kan ze niet opjagen. Je kan ze niet van de ene dag op de andere aanwerven.
+Dat is de moat: het duurzame concurrentievoordeel van Hermès.
+Concurrenten kunnen het ontwerp kopiëren.
+Ze kunnen de mensen niet kopiëren.
+En schaarste is enorm winstgevend:
+2016: 33 cent operationele winst per €1 omzet
+2025: 41 cent operationele winst per €1 omzet
+En de familie Hermès leidt het bedrijf nog altijd, zes generaties later.
+Ze denken in decennia, niet in kwartalen.
+Een interessante kans
+Waarom staat Hermès vandaag in de spotlight?
+De afgelopen 12 maanden daalde het aandeel met 39%:
+De reden?
+De groei vertraagt.
+In het derde kwartaal groeide de omzet met 4,3% bij constante wisselkoersen.
+Dat is de traagste groei in zes jaar.
+China is zwak.
+En Azië zonder Japan groeide in de eerste negen maanden maar met 1,6%.
+Maar het hart van het bedrijf doet het uitstekend.
+In het derde kwartaal groeide de omzet van lederwaren met 10,8%.
+Hermès is zelden goedkoop.
+Vandaag noteert het aandeel te
+
+*[Volledige tekst beschikbaar via Substack]*
