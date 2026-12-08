@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 08/12/2026 | 🚀 Het geheim van groeibeleggen | Slegers newsletter |
 | 06/12/2026 | De koopjes van de maand | Slegers newsletter |
 | 05/12/2026 | 🎙️Lezing: Beleggen in monopolies | Slegers newsletter |
 | 03/12/2026 | Bedankt, Warren Buffett | Slegers newsletter |
@@ -6184,5 +6185,62 @@ Maar het hart van het bedrijf doet het uitstekend.
 In het derde kwartaal groeide de omzet van lederwaren met 10,8%.
 Hermès is zelden goedkoop.
 Vandaag noteert het aandeel te
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 🚀 Het geheim van groeibeleggen
+**Datum:** 08/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Groeibeleggen is de laatste tijd een onderwerp dat vaak terugkomt bij onze lezers.
+En ook ik denk er steeds vaker over na.
+Niet zo lang geleden las ik het boeiende boek Rule Breaker Investing.
+Het boek is geschreven door David Gardner, medeoprichter van The Motley Fool en één van de bekendste groeibeleggers ter wereld.
+Bij De Kwaliteitsbelegger focussen we op kwaliteitsbedrijven.
+Maar hoe meer ik las, hoe meer ik besefte: de beste kwaliteitsbedrijven van morgen beginnen vaak als de Rule Breakers van vandaag.
+Ben jij klaar voor G-Day?
+Maak kennis met de man die lezers van Compounding Quality en De Kwaliteitsbelegger net $300.000 liet winnen… Hij koos 6 groeiaandelen die allemaal meer dan verdubbelden…
+Ontdek hier alles wat je moet weten:
+Maak kennis met David Gardner
+Een paar maanden geleden waren Kris en ik in Dublin voor Investicon, het beleggersevent van MyWallSt.
+Ik stelde er drie kwaliteitsaandelen voor. David Gardner had het over groeibeleggen.
+En ja, we konden samen op de foto:
+Wat mij het meest opviel: zijn beleggingsfilosofie lijkt sterk op die van mijn vriend Kris.
+Op het podium deelde Gardner drie van zijn favoriete ideeën.
+Kris belegt al in twee daarvan.
+En weet je wat?
+We onthullen ze alle drie op G-Day [  ].
+Waarom dit belangrijk is
+Het boek van Gardner draait volledig om het vinden van de grote beurswinnaars van morgen.
+Weinig mensen hebben meer gezag op dat vlak. 
+Met zeven 100-baggers (aandelen die 100 keer in waarde stegen) geldt hij als één van de beste groeibeleggers ter wereld.
+Kijk maar eens naar de tabel:
+Pick Date: de datum waarop hij in het aandeel belegde
+Bagger: hoeveel keer het aandeel in waarde steeg
+Zoals je ziet, steeg zijn belegging in Booking Holdings alleen al met meer dan 200 keer (!).
+Het boek van Gardner vermijdt ingewikkeld jargon en moeilijke formules.
+Optimisme, tijd en moed. Volgens Gardner zijn dat de belangrijkste ingrediënten voor uitzonderlijke rendementen.
+Hij vat zijn aanpak samen in drie duidelijke delen:
+1️⃣ De 6 gewoontes van de Rule Breaker-belegger
+2️⃣ De 6 kenmerken van een Rule Breaker-bedrijf
+3️⃣ De 6 principes van de Rule Breaker-portefeuille
+Ik ga niet het hele boek verklappen.
+Maar laten we de zes kenmerken van een Rule Breaker-bedrijf bekijken en ze toepassen op een bedrijf dat we al een tijdje volgen: Vita Coco ($COCO).
+Zie het als een case study, niet als koopadvies.
+1. Marktleider en first mover
+Rule Breakers leiden een markt of creëren een nieuwe markt. 
+Ze bepalen zelf de spelregels in plaats van zich aan te passen aan een bestaande markt.
+Past dat bij Vita Coco? ✅
+Absoluut.
+Vita Coco zette kokoswater wereldwijd op de kaart als een gezond alternatief voor frisdrank.
+Het bedrijf koppelde het drankje aan een levensstijl van gezondheid en welzijn. 
+Zo creëerde het een markt waarin het uitgroeide tot de grootste speler.
+En die markt groeit nog altijd snel. 
+In oktober 2026 noemde medeoprichter Michael Kirban kokoswater “één van de snelst groeie
 
 *[Volledige tekst beschikbaar via Substack]*
