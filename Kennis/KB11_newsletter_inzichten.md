@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 09/12/2026 | Je ging vreemd [🚨 BETRAPT] | Slegers newsletter |
 | 08/12/2026 | 🚀 Het geheim van groeibeleggen | Slegers newsletter |
 | 06/12/2026 | De koopjes van de maand | Slegers newsletter |
 | 05/12/2026 | 🎙️Lezing: Beleggen in monopolies | Slegers newsletter |
@@ -6242,5 +6243,53 @@ Het bedrijf koppelde het drankje aan een levensstijl van gezondheid en welzijn.
 Zo creëerde het een markt waarin het uitgroeide tot de grootste speler.
 En die markt groeit nog altijd snel. 
 In oktober 2026 noemde medeoprichter Michael Kirban kokoswater “één van de snelst groeie
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Je ging vreemd [🚨 BETRAPT]
+**Datum:** 09/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag belegger 👋
+🤑 Stel dat je twee miljard euro verdiende. Zou je dan nog hebberiger [  ] worden?
+Het klinkt als een gekke vraag.
+Maar samen is dat min of meer wat jou en mij net overkwam.
+In de afgelopen drie jaar.
+Want stel dat elke abonnee op mijn portefeuille van De Kwaliteitsbelegger en Compounding Quality elke zet exact heeft gevolgd. Dan betekent dat… dat we samen net meer dan twee miljard euro winst op zak staken.
+Eerst vroeg ik me af of dat cijfer wel kon kloppen.
+Want sommigen van jullie belegden natuurlijk minder dan mijn modelportefeuille.
+Toen besefte ik dat er tussen de andere volgers ook een paar kerels zitten die misschien flink wat meer belegden:
+Dus misschien valt het allemaal tegen elkaar weg!
+Ik ben gewoon blij dat we het de afgelopen jaren allemaal zo goed deden met De Kwaliteitsbelegger.
+Maar eerlijk gezegd is dat niet wat me echt verrast.
+Wat me wél verrast, is wat jij vorige maand deed…
+In theorie is een mailinglijst vol met de slimste en meest gedisciplineerde kwaliteitsbeleggers ter wereld (sommigen beroemd, anderen wat minder)... best tevreden met hun twee miljard euro.
+Die winst bewijst toch dat je weet wat kwaliteit is. Zowel bij aandelen als bij hoe je je focus richt.
+Je bent gedisciplineerd. Stoïcijns. Onverstoorbaar. 💪
+Niets kan je afleiden om samen met mij nog eens twee miljard te verdienen op de saaie manier.
+Dus stel bijvoorbeeld:
+Ik vertel je dat een andere, vrij onbekende Belgische belegger net 19 keer zijn geld verdiende met Shopify, 10 keer met Crowdstrike, acht keer met Cloudflare, vier keer met AMD en het dubbele met ASML… en dat dat nog maar een druppel op een hete plaat was naast zijn vroege positie in Nvidia, die x96 ging…
+Wat zou jou dat dan kunnen schelen?
+Je hebt al je beleggingsplan.
+En daar hou je je aan.
+Dit zou dus zeker niet gebeuren:
+Alleen… het gebeurde wél.
+Meer dan 3.000 beleggers van De Kwaliteitsbelegger konden het gewoon niet laten.
+Zoals je ondertussen waarschijnlijk weet, is dat “schatje in het rode shirt”, met dat adembenemende trackrecord in groeibeleggen, mijn goede vriend en collega Kris Heyndrikx.
+En die hebberige blik over de schouder?
+Die noemen we al een tijdje Growth Investing Academy.
+Dit vertelden een paar van die 3.000 lezers van De Kwaliteitsbelegger me erover, nadat ik hen “betrapte op vreemdgaan”:
+“Growth Investing Academy is echt geweldig. Wat een mooie balans tussen aandacht voor groei en diep onderzoek.”
+ “Ik kan niet wachten op G-Day. Ik ben benieuwd welke nieuwe aandelen Pieter zal kiezen.”
+“De kristallen bol van Pieter lijkt de recente koerscorrectie bij groeiaandelen voorspeld te hebben. Lijkt me een mooi instapmoment?” 
+Met die eerste twee uitspraken ben ik het helemaal eens.
+En de derde… dat is gewoon puur geluk met de timing, voor ons allemaal.
+Ik verdien daar geen enkele eer voor.
+En de waarheid is: de andere lezers van De Kwaliteitsbelegger gingen niet vreemd… en ze gaven ook niet toe aan hun “fear of missing out”… ze GROEIDEN.
+Wa
 
 *[Volledige tekst beschikbaar via Substack]*
