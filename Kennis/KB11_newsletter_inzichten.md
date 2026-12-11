@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 10/12/2026 | Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook) | Slegers newsletter |
 | 09/12/2026 | Je ging vreemd [🚨 BETRAPT] | Slegers newsletter |
 | 08/12/2026 | 🚀 Het geheim van groeibeleggen | Slegers newsletter |
 | 06/12/2026 | De koopjes van de maand | Slegers newsletter |
@@ -6291,5 +6292,46 @@ En de derde… dat is gewoon puur geluk met de timing, voor ons allemaal.
 Ik verdien daar geen enkele eer voor.
 En de waarheid is: de andere lezers van De Kwaliteitsbelegger gingen niet vreemd… en ze gaven ook niet toe aan hun “fear of missing out”… ze GROEIDEN.
 Wa
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook)
+**Datum:** 10/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste beleggers,
+Ik vierde onlangs mijn 30ste verjaardag in Las Vegas.
+Mijn vriend Kris Heyndrikx vierde zijn 50ste! 🥳
+Volgens het cliché ben ik dan de groeibelegger van ons twee.
+Ik zou meer risico durven nemen, een langere tijdshorizon hebben en meer openstaan voor nieuwe ideeën.
+Maar dat cliché zet je op het verkeerde been.
+Want Kris heeft veel meer te vieren dan een mijlpaalverjaardag. Of zoals we in België zeggen: “het feestvarken zijn”…
+Hij zag zijn geld maal [  ]  [  ]19 gaan met Shopify, maal 10 met Crowdstrike, maal 8 met Cloudflare, maal 4 met AMD, maal 2  met ASML… en maar liefst maal 96 met Nvidia [  ]. [  ]
+Hoe jong van hart wil je het hebben?
+Sterker nog: de bekendste groeibelegger ter wereld van recent was misschien wel Warren Buffett.
+Zoals je weet is hij helaas overleden vorige week. 
+We hebben heel veel te denken aan het Orakel van Omaha.
+Buffett vierde zijn eigen 96ste verjaardag door zijn zelfgekozen opvolger als CEO van Berkshire Hathaway terug te fluiten… en een gigantische nieuwe positie te nemen in de AI-uitbouw van Google.
+(Die positie staat momenteel -11% en ziet er voor ons nu bijzonder aantrekkelijk uit…)
+Je voelt waarschijnlijk zelf ook hoe vreemd dit moment is.
+Op de beurs vecht FOMO (fear of missing out) nu plots met FOGO (fear of getting obliterated)…
+Dat zorgt voor heel gunstige prijzen voor kwaliteitsbeleggers zoals wij…
+Het is één van die momenten waarop “het tij zich terugtrekt [en] je ontdekt wie er naakt aan het zwemmen was”, zoals oom Warren het zei. 👙
+Meer over dit alles op ons GRATIS G-Day-event op 16 december… KLIK NU HIER om je in te schrijven, en je krijgt ook ons nieuwe e-book  [  ]met de meest belangrijke mythes omtrent groeibeleggen. [  ]
+Daarom gingen Kris en ik onlangs te rade bij een andere oom. Hij blies dit jaar 147 kaarsjes uit op zijn taart.
+We wilden weten of hij wijze raad had over groeibeleggen…
+Het is een vreemde vergelijking.
+Maar je kan de relatie tussen kwaliteitsbeleggen en groeibeleggen vergelijken met die tussen de klassieke natuurkunde van Newton en de relativiteitstheorie van Einstein.
+🎱 Kwaliteitsprincipes zijn nog altijd “correct” voor het grootste deel van het waarneembare universum (van aandelen), net zoals de wetten van Newton.
+📐Groeibeleggen is geen wereld van magie, maar van wiskunde, net zoals de natuurkunde na Einstein.
+🌌 Alleen moet die wiskunde rekening houden met de eigenschappen van een paar heel vreemde, niet-klassieke objecten. Die bevinden zich op grote afstand en hebben een enorme zwaartekracht.
+Die “objecten” zijn de Shopify’s, Crowdstrikes, Cloudflares en andere bedrijven die elk model breken.
+Volgens een klassieke kwaliteitsanalyse zouden ze eenvoudigweg niet mogen bestaan.
+Maar hun voordelen, vooral hun moat, zijn zo groot dat ze een aantal kleinere nadelen beginnen te overweldigen zodra ze genoeg schaal hebben.
+En om zowel Steve Jobs als Stephen Hawking vrij te citeren: Nvidia was de afgelopen jaren een nog vreemder, nog zwaarder
 
 *[Volledige tekst beschikbaar via Substack]*
