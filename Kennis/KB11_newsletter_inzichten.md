@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 12/12/2026 | Schok in het G-Day-“toernooi” 🏥 | Slegers newsletter |
 | 11/12/2026 | Welke van deze 7 is de volgende AMZN? 💳 | Slegers newsletter |
 | 10/12/2026 | Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook) | Slegers newsletter |
 | 09/12/2026 | Je ging vreemd [🚨 BETRAPT] | Slegers newsletter |
@@ -6390,5 +6391,49 @@ Maar nogmaals: Kris wil niet gokken welk aandeel de volgende “singulariteit”
 Net als onze strategie bij De Kwaliteitsbelegger gebruikt hij echte bedrijfsdata om een slimmere inschatting te maken.
 Zo vind je de beste belegging, ook al is het niet de eerste belegging.
 (Volgens mij is 19 keer je gel
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Schok in het G-Day-“toernooi” 🏥
+**Datum:** 12/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste Compounders,
+Kris onthulde gisteren een groot geheim.
+De 3 aandelen die hij officieel voor mij (en jou) zal kiezen om €100.000 in te beleggen…
+… met elkaar in gevecht in een “toernooi” dat verstopt zit in zijn notitieboekje!
+En vergeet niet: dat magische notitieboekje leverde de afgelopen drie jaar een gemiddelde winst op van meer dan 100%!
+Sluit je dus zeker aan bij meer dan 20.000 andere lezers van De Kwaliteitsbelegger: voor de grote onthulling op ons GRATIS G-Day-event op 16 december. [  ]
+KLIK NU HIER om je in te schrijven, en je krijgt er ook het nieuwe e-book  [  ]Most Dangerous Myths of Growth Investing [  ] van Kris bij. [  ]
+Vandaag bekijken we een voorronde uit de groepsfase van dat toernooi.
+En de groep van vandaag is: aandelen in gezondheidszorg en medische technologie 🏥.
+Het is opnieuw een categorie waarin Kris een bewezen expert is.
+Eén van zijn vele successen:
+Hij maakte een winst van +462% toen zijn vroege positie in Livongo werd overgenomen door Teladoc. 🎣
+En anders dan bij e-commerce, waar te veel beleggers de “second inning” verwarren met de “ninth inning”…
+… Of bij AI, waar je moeilijk kan zeggen of we zelfs al op de parking van het stadion staan, maar iedereen en zijn broer toch al een vaste mening heeft…
+Bij deze categorie begint de financiële media pas net door te krijgen hoe groot de kans is:
+Maar vergeet wat zij zeggen.
+Laten we kijken wat het notitieboekje van Kris zegt.
+We beginnen, net als gisteren, met de “eervolle vermeldingen”.
+Het zijn aandelen die nipt afvielen nog voor de groepsfase van dit toernooi begon.
+💊 Eli Lilly was dit jaar een grote winnaar voor Kris, ook al staat de S&P 500 sinds begin dit jaar in het rood.
+Het bedrijf heeft voor de komende jaren een pijplijn vol wonderpillen die “beter dan Ozempic” zijn, tegen diabetes en voor gewichtsverlies.
+Dat begint met hun megahits Mounjaro en Zepbound, en hun nieuwere pilversie Foundayo.
+Daarna volgt retatrutide, met een “drievoudige werking”.
+Dat middel zou ook helpen tegen artritis en chronische pijn. En het kreeg al groen licht voor fase 3 van de FDA-studies.
+Hetzelfde geldt voor orforglipron, dat ook helpt bij slaapapneu en hoge bloeddruk.
+En daarachter zitten nog meer baanbrekende GLP-producten in fase 2, zoals brenipatide, dat misschien ook alcoholisme, bipolaire stoornis en zware depressie kan afremmen.
+🤹 Maar Kris vraagt zich af of Lilly al niet “priced to perfection” is.
+En of het niet moeilijk wordt om die hele pijplijn foutloos uit te voeren.
+Recente berichten over nieuw ontdekte, zeldzame bijwerkingen van dit soort medicijnen zijn maar één voorbeeld van die moeilijkheid.
+🧑‍⚕️ Intuitive Surgical was dit jaar ook een winnaar voor Kris.
+Het bedrijf maakt een platform voor robotchirurgie.
+Dat platform dicht de geografische kloof die de beste dokters ter wereld vroeger belette om patiënten te helpen die ver van grote ziekenhuizen wonen.
+En hoewel ze al meer dan 12.094 van die duizelingwekkende “Da Vinci”-machines van e
 
 *[Volledige tekst beschikbaar via Substack]*
