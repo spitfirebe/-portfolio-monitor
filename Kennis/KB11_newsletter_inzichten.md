@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 11/12/2026 | Welke van deze 7 is de volgende AMZN? 💳 | Slegers newsletter |
 | 10/12/2026 | Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook) | Slegers newsletter |
 | 09/12/2026 | Je ging vreemd [🚨 BETRAPT] | Slegers newsletter |
 | 08/12/2026 | 🚀 Het geheim van groeibeleggen | Slegers newsletter |
@@ -6333,5 +6334,61 @@ Die “objecten” zijn de Shopify’s, Crowdstrikes, Cloudflares en andere bedr
 Volgens een klassieke kwaliteitsanalyse zouden ze eenvoudigweg niet mogen bestaan.
 Maar hun voordelen, vooral hun moat, zijn zo groot dat ze een aantal kleinere nadelen beginnen te overweldigen zodra ze genoeg schaal hebben.
 En om zowel Steve Jobs als Stephen Hawking vrij te citeren: Nvidia was de afgelopen jaren een nog vreemder, nog zwaarder
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Welke van deze 7 is de volgende AMZN? 💳
+**Datum:** 11/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste belegger 👋
+Gisteren hadden we het over zeldzame groeiaandelen.
+Aandelen waarbij de winst en de impact een “singulariteit” bereiken.
+(Niet het soort singulariteit waar de techbro’s van dromen. Wel het soort dat Stephen Hawking écht aantoonde, diep in de ruimte.)
+Met andere woorden: iets dat echt bestaat, terwijl de gewone regels van de natuurkunde zeggen dat het onmogelijk is.
+Of hier: de gewone regels van het beleggen.
+En we zagen ook hoe mijn collega Kris een manier vond om dit soort bedrijven op te sporen.
+De vraag van vandaag… Kan de bliksem twee keer inslaan? ⚡
+Stel je voor dat je aandeelhouder bent van Amazon.com.
+Zoals Kris dat vandaag nog altijd is.
+En misschien jij ook.
+Denk even dat het december 2009 is…
+De rest van de beurs zit midden in een nieuwe crash.
+Maar jouw “singulariteit” ontsnapt naar een eigen werkelijkheid.
+Het aandeel staat zelfs 100 keer hoger dan bij de beursgang.
+Voor de tweede keer eigenlijk…
+Want je bent net terug op het niveau waar je in december 1999 al stond. 💹
+En toch…
+Het marktaandeel van e-commerce in de VS bedraagt nog altijd maar 3,8%.
+Met andere woorden: alleen al door die ene trend zou hier nog 5 tot 10 keer groei in moeten zitten.
+(En dat is de jaren daarna ook echt gebeurd.)
+Of zoals de Amerikanen zouden zeggen: deze wedstrijd zit nog maar in de “second inning.” ⚾
+Wat je nog niet weet?
+Amazon in 2009 heeft nog andere wedstrijden te winnen.
+In plaats van alleen boeken te versturen, kan het bedrijf… alles versturen.
+En in plaats van alleen alles te versturen, kan het zijn kostenpost voor de cloud ombouwen tot een nog winstgevender bedrijf.
+Daarna doet het hetzelfde met zijn kostenpost voor logistiek.
+Om nog maar te zwijgen van wat het nog kan worden: een filmstudio, een reus in elektronica, een medisch bedrijf, een supermarkt en het machtigste reclamebureau ter wereld.
+Daarom ging het aandeel… na die eerste x100… nog eens maal 35!
+Maar vandaag vragen we ons niet af of Amazon nog altijd een koopje is.
+Of wat het volgende hoofdstuk wordt.
+(Al is dat een interessante vraag waar Kris later misschien nog iets over zegt.)
+Onze échte vragen zijn deze:
+A. Kan je dit groeipad herhalen?
+B. En als dat kan: mogen we dan gewoon plaatsnemen in de “second inning”… met nog veel wedstrijd te gaan… en de achtbaan overslaan die je maag eerst deed keren?
+Kijk je naar het trackrecord van Kris zelf, dan is het antwoord… ja.
+Hij zag zijn belegging in Shopify maal 19 gaan. ⚡
+Shopify werd een nieuwe concurrent van Amazon in e-commerce, waar niemand dat mogelijk achtte.
+Hoe?
+Door te focussen op de “long tail” van onafhankelijke verkopers.
+Op zijn piek stond het aandeel zelfs meer dan 100 keer hoger.
+Maar nogmaals: Kris wil niet gokken welk aandeel de volgende “singulariteit” wordt…
+Net als onze strategie bij De Kwaliteitsbelegger gebruikt hij echte bedrijfsdata om een slimmere inschatting te maken.
+Zo vind je de beste belegging, ook al is het niet de eerste belegging.
+(Volgens mij is 19 keer je gel
 
 *[Volledige tekst beschikbaar via Substack]*
