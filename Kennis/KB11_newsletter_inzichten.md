@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 13/12/2026 | Traag = snel [ons vreemde AI-beleggingsplan 🤖 ] | Slegers newsletter |
 | 12/12/2026 | Schok in het G-Day-“toernooi” 🏥 | Slegers newsletter |
 | 11/12/2026 | Welke van deze 7 is de volgende AMZN? 💳 | Slegers newsletter |
 | 10/12/2026 | Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook) | Slegers newsletter |
@@ -6435,5 +6436,50 @@ Recente berichten over nieuw ontdekte, zeldzame bijwerkingen van dit soort medic
 Het bedrijf maakt een platform voor robotchirurgie.
 Dat platform dicht de geografische kloof die de beste dokters ter wereld vroeger belette om patiënten te helpen die ver van grote ziekenhuizen wonen.
 En hoewel ze al meer dan 12.094 van die duizelingwekkende “Da Vinci”-machines van e
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Traag = snel [ons vreemde AI-beleggingsplan 🤖 ]
+**Datum:** 13/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste Compounders,
+Zoals je ondertussen al zag in Growth Investing Academy, delen Kris Heyndrikx en ik niet alleen heel wat Belgische biertjes.
+Maar ook heel wat beleggingsprincipes.
+En de belangrijkste daarvan… is net die waar we jou het meest onder lieten lijden.
+Kijk maar hoe gedetailleerd deze reeks was. En hoe lang we erover deden om eindelijk te kunnen antwoorden op de vraag nummer 1 die alle lezers van De Kwaliteitsbelegger nu stellen:
+Is het eindelijk tijd voor kwaliteitsbeleggers zoals wij om in AI-aandelen te springen?
+En als we dat doen, kopen we dan een dip… of proberen we een vallend mes te vangen?
+Je krijgt het definitieve antwoord van Pieter en Kris op ons GRATIS G-Day event op 16 dec… [  ]
+Waarom dan die voorzichtige aanpak wat betreft AI?
+Laten we het vragen aan de bekendste militaire eenheid sinds de Ottomaanse Janitsaren, de Varangiaanse Garde of de Heilige Schaar van Thebe…
+Juist, de Amerikaanse Navy SEALs.
+Die werden beroemd door hun regel om op het slagveld overweldigend snel te zijn.
+Je vindt die regel terug in deze paradox uit hun trainingsmateriaal:
+“Traag is vloeiend, en vloeiend is snel.”
+Want zoals Kris ons vandaag wil tonen… de vraag is niet of we voor of achter lopen op de “AI-trade”.
+De vraag is welke trade we eigenlijk bedoelen.
+Als het gaat om een eerste stap in LLM-hyperplatformen, dan lopen we misschien wel achter.
+Maar zoals je zag met Amazon in je vorige editie van Growth Investing Academy, kan achterlopen nog altijd perfect op tijd zijn. 🐢🚀
+(Daarom zal het je niet verbazen dat Kris ook een positie heeft in Google… hij was onze vriend Warren Buffett te snel af. En ondanks de recente verkoopgolf zit hij op een grote winst.)
+Laat zijn en toch perfect op tijd: dat geldt nog meer voor de infrastructuur die AI mogelijk maakt.
+Of zoals Amerikanen zeggen: “pikhouwelen en schoppen tijdens de goldrush.”
+Was Kris te laat bij Nvidia, waar zijn belegging maal 86 ging?
+Zijn belegging had immers x9.735 kunnen gaan, als hij vroeger had belegd.
+Dan was elke €100 bijna een miljoen geworden.
+(Echt gebeurd: één van de webontwikkelaars die we voor dit project inschakelen, haalde zo’n winst met een piepkleine positie in NVDA. Dat noem je “FU-money”. Dus soms merken we dat hij niet zo vaak beschikbaar is voor ons!)
+Maak je je te veel zorgen om “te laat zijn”? Dan kan dat je verlammen om nog in te stappen.
+Zelfs als nu instappen verstandiger is, en zelfs beter voor jou als je rekening houdt met het risico.
+Denk maar aan het verhaal dat Kris en ik je vertelden over onze weddenschap op café.
+Dat publiceren we morgen even opnieuw, voor wie het de eerste keer miste.
+Kris zijn belegging ging al maal 19 met precies dit aandeel toen ik wedde dat het al te duur was…
+En sindsdien ging het nog eens x5.
+Moest hij zijn neus ophalen voor die x19, omdat iemand anders er meer en vroeger bij was?
+Moest ik mijn neus ophalen voor die vijf keer, gewoon omdat Kris er meer en vroeger bij was?
+Wat je vergeet bij zo’n spijti
 
 *[Volledige tekst beschikbaar via Substack]*
