@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 14/12/2026 | Een boek voor jou vandaag, en een cheque op woensdag 📗 💰 | Slegers newsletter |
 | 13/12/2026 | Traag = snel [ons vreemde AI-beleggingsplan 🤖 ] | Slegers newsletter |
 | 12/12/2026 | Schok in het G-Day-“toernooi” 🏥 | Slegers newsletter |
 | 11/12/2026 | Welke van deze 7 is de volgende AMZN? 💳 | Slegers newsletter |
@@ -6481,5 +6482,46 @@ En sindsdien ging het nog eens x5.
 Moest hij zijn neus ophalen voor die x19, omdat iemand anders er meer en vroeger bij was?
 Moest ik mijn neus ophalen voor die vijf keer, gewoon omdat Kris er meer en vroeger bij was?
 Wat je vergeet bij zo’n spijti
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Een boek voor jou vandaag, en een cheque op woensdag 📗 💰
+**Datum:** 14/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste Compounders,
+Je verdient een beloning voor al je inzet...
+Als ik goed tel, is dit de 24ste aflevering van Growth Investing Academy!
+Kris en ik gooiden zo veel naar je hoofd, en zo snel, dat je misschien een belangrijk detail gemist hebt.
+En dat detail wordt binnenkort heel belangrijk voor jou.
+Op 16 december om 15:00 bestormen we namelijk de stranden van G-Day. 🪖
+Ik neem aan dat je al ingeschreven bent. Ben je dat nog niet, of weet je het niet meer zeker? Klik dan nu meteen hier om je inschrijving te bevestigen... [  ]
+G-Day is de enige plek en het enige moment waarop je ontdekt in welke 3 aandelen ik elk €100.000 ga beleggen:
+🛒 Eén e-commerceaandeel
+🏥 Eén medtech-aandeel
+🤖 Eén AI-aandeel
+Laten we dus beginnen met deze beloning…
+Al in oktober beloofde ik je iets.
+We zouden alle belangrijkste lessen uit Growth Investing Academy samenvatten in één kort e-book.
+En dat zouden we kort voor G-Day aan jou geven.
+Sommigen van jullie zagen al een eerdere, onvolledige ‘bètaversie’ van dat e-book.
+Maar vandaag maak ik mijn oorspronkelijke belofte waar:
+Klik hier om jouw officiële, volledige exemplaar van  [  ]De 10 gevaarlijkste mythes over groeibeleggen [  ] te downloaden. [  ]
+Maar vergeet die andere belofte niet.
+Francesca De Goede, net als jij een lezer van de Academy, vergat ze zeker niet.
+Ze stuurde ons gisteren vanuit Amsterdam dit bericht:
+“Beste Pieter & Kris, niet te verwarren met boomer-rockster Peter Criss 💋. Ik klaag niet graag, want Growth Investing Academy is echt een schot in de roos geweest, zeker als je bedenkt dat het allemaal gratis was. Maar jullie zeiden iets over het weggeven van €300.000 aan klanten en daar is toen nooit meer op teruggekomen. Daar laat ik jullie niet zo makkelijk mee wegkomen, mannen.”
+Hmm…
+We willen er ook helemaal niet mee wegkomen, Francesca!
+Dus laten we die tweede belofte van een mooie beloning nog eens bekijken…
+🍻 Je weet al dat ik (Pieter) €300.000 aan Kris ‘verloor’ toen Nvidia het beter deed dan Medpace. En ja, dat klopt nog altijd ruimschoots, zelfs na de recente daling van AI-aandelen.
+🤝 Je weet ook dat Kris mij die verliespost sportief liet ‘kapitaliseren’. In plaats van hem te betalen, stop ik het geld in mijn eigen portefeuille. Daarmee beleg ik in drie van zijn aandelenkeuzes.
+💳 De eerste wordt zijn favoriete e-commerceaandeel. In die categorie staat zijn grootste winnaar +1.818% hoger. Recenter scoorde hij ook met Coupang en Paycom. Maar zoals je vrijdag zag, heeft hij vooral SHOP, SE en *MELI in het vizier.
+🏥 De tweede wordt zijn favoriete medtech-aandeel. Kris maakte +462% winst toen zijn vroege positie in Livongo werd overgenomen door Teladoc. Recenter scoorde hij ook met Intuitive Surgical en Eli Lilly. Maar zoals je vrijdag zag, heeft hij vooral TMDX, TEM en *HIMS in het vizier.
+🤖 De derde wordt zijn favoriete AI-aandeel. Kris maakte net een duizelingwekkende +9.600% op Nvidia. Daar komen nog +365% op AMD, +971% op Crowdstrike en +795% op Cloudflare bij… Toch 
 
 *[Volledige tekst beschikbaar via Substack]*
