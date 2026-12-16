@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 15/12/2026 | ✋ Geef me 5 (gunsten vóór G-Day) | Slegers newsletter |
 | 14/12/2026 | Een boek voor jou vandaag, en een cheque op woensdag 📗 💰 | Slegers newsletter |
 | 13/12/2026 | Traag = snel [ons vreemde AI-beleggingsplan 🤖 ] | Slegers newsletter |
 | 12/12/2026 | Schok in het G-Day-“toernooi” 🏥 | Slegers newsletter |
@@ -6525,3 +6526,34 @@ Dus laten we die tweede belofte van een mooie beloning nog eens bekijken…
 🤖 De derde wordt zijn favoriete AI-aandeel. Kris maakte net een duizelingwekkende +9.600% op Nvidia. Daar komen nog +365% op AMD, +971% op Crowdstrike en +795% op Cloudflare bij… Toch 
 
 *[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## ✋ Geef me 5 (gunsten vóór G-Day)
+**Datum:** 15/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Beste Compounders,
+Doe nog deze vijf laatste kleine gunsten voor mij.
+(Of zoveel als je kan!)
+Morgen onthullen Kris en ik op het grote event onze drie officiële “G-Day”-aandelen. Doe dit dus vóór dat moment:
+Zet het in je agenda… voor morgen om 15u00. Kies de link die voor jou het best werkt: Google [  ] ~ Outlook [  ] ~ Yahoo [  ] ~ Apple [  ].
+Download je gratis boek… Heb je De 10 gevaarlijkste mythes over groeibeleggen nog niet gelezen? Dan kan je de volledige, definitieve versie hier downloaden. [  ]
+Heb je de tijd? Dan is het een goede voorbereiding op G-Day. Heb je die tijd niet? Geen zorgen.
+Bekijk de video van vandaag… Heb je de hilarische deep dive van Pieter en Kris over het ontstaan van G-Day nog niet gezien? Bekijk ‘m hier. [  ]
+Mail ons je vraag… via pieter@compoundingquality.net [ mailto:pieter@compoundingquality.net ] …
+Misschien hebben we tijdens het event geen tijd om al die vragen te beantwoorden. Maar zo zien we welke vragen het vaakst terugkomen. Die krijgen voorrang. Voor de rest zoeken we later deze week een andere manier om te antwoorden.
+Bewaar de G-Day-website… via de nieuwe link die we net maakten: bekijk ‘m hier. [  ]
+ … Surf je er nu al naartoe? Dan zie je natuurlijk een “binnenkort beschikbaar”-bericht, want het event is nog niet begonnen. Maar zo weet je waar je moet zijn als je uitnodigingsmail morgen om een of andere reden verloren gaat.
+En in ruil voor al deze gunsten doen wij één gunst voor jou…
+… we laten je met rust tot morgenochtend!
+Dus vandaag geen beleggingslessen meer over schaalvoordelen of de verloningen van het management.
+En ook geen rare vergelijkingen meer met zwarte gaten of Navy SEALs.
+Gewoon een korte stilte voor de storm, van minder dan 24 uur. Want morgenochtend willen we ons brein én ons geld laten groeien… “live” op G-Day. [  ]
+Tot dan,
+Pieter Slegers
+CEO van De Kwaliteitsbelegger
+Disclaimer
+Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
