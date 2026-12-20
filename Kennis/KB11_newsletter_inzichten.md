@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 20/12/2026 | 🔎 MercadoLibre: Deep Dive van 35 pagina’s | Slegers newsletter |
 | 15/12/2026 | ✋ Geef me 5 (gunsten vóór G-Day) | Slegers newsletter |
 | 14/12/2026 | Een boek voor jou vandaag, en een cheque op woensdag 📗 💰 | Slegers newsletter |
 | 13/12/2026 | Traag = snel [ons vreemde AI-beleggingsplan 🤖 ] | Slegers newsletter |
@@ -6557,3 +6558,63 @@ Pieter Slegers
 CEO van De Kwaliteitsbelegger
 Disclaimer
 Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
+
+---
+
+## 🔎 MercadoLibre: Deep Dive van 35 pagina’s
+**Datum:** 20/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Vandaag deel ik een investment case van mijn vriend Kris.
+Over welk bedrijf?
+MercadoLibre ($MELI).
+Het is dé online marktplaats en digitale bank van Latijns-Amerika.
+Stel dat je bij de beursgang in 2007 €10.000 in MercadoLibre had belegd. 
+Dan was die belegging vandaag €820.000 (!) waard.
+Vandaag krijg je een investment case van 35 (!) pagina’s over het bedrijf.
+MercadoLibre - Algemene informatie
+👔 Bedrijfsnaam: MercadoLibre, Inc.
+✍️ ISIN: US58733R1023
+🔎 Ticker: $MELI
+📚 Type: Online marktplaats en fintech
+📈 Beurskoers: $1.456
+💵 Beurswaarde: $73.9 miljard
+📊 Gemiddeld dagelijks handelsvolume: €1,0 miljard
+Hoe verdient MercadoLibre geld?
+MercadoLibre runt de grootste online marktplaats van Latijns-Amerika. Daarnaast bouwde het bedrijf Mercado Pago, een digitale bank.
+Het bedrijf verdient geld aan commissies op wat verkocht wordt via hun website, advertenties, kosten op betalingen en rente op leningen. Over de laatste 12 maanden bedroeg de omzet $38,5 miljard. Fintech is goed voor 43% daarvan.
+Zo is de omzet verdeeld:
+De essentie
+De essentie van MercadoLibre kan je hier terugvinden (klik op de afbeelding om ze te vergroten):
+De volledige analyse telt maar liefst 35 pagina’s.
+Daarom delen we eerst drie belangrijke inzichten voordat we erin duiken.
+De drie belangrijkste inzichten
+Hier zijn de 3 belangrijkste inzichten:
+1. 31 kwartalen met meer dan 30% groei
+Er zijn 83.000 beursgenoteerde bedrijven. Slechts één daarvan liet zijn omzet 31 kwartalen op rij met meer dan 30% groeien.
+Dat is MercadoLibre.
+In het derde kwartaal van 2026 groeide de omzet met 45% tot €10,75 miljard:
+2. Shoppers die ook bankieren, zijn superklanten
+Sommige klanten shoppen én bankieren bij MercadoLibre.
+Zij brengen drie tot vier keer zoveel omzet per gebruiker op. En hun aantal groeide in één jaar met 33%.
+Dat is sneller dan elke andere groep.
+Elk deel van het ecosysteem voedt het volgende deel:
+3. Sterke compounder
+Sinds de beursgang in 2007 is het aandeel ongeveer 82 keer zoveel waard geworden.
+Het aandeel staat 43% onder zijn piek. Toch leverde het in tien jaar tijd een rendement van 833% op.
+De S&P 500 leverde over dezelfde periode 224% op.
+De laatste vijf jaar waren zwakker: het aandeel steeg met 22,2%, tegenover 54% voor de S&P 500:
+Conclusie analyse
+Laten we nu de volledige analyse voor je samenvatten.
+MercadoLibre is de grootste online marktplaats en digitale bank van Latijns-Amerika:
+De marktplaats: 93,9 miljoen unieke actieve kopers in het derde kwartaal van 2026, 22% meer dan een jaar eerder.
+Mercado Pago: 92,9 miljoen maandelijks actieve gebruikers, 29% meer dan een jaar eerder.
+Daarnaast bouwde MercadoLibre zijn eigen logistieke netwerk en een snelgroeiende advertentietak.
+MercadoLibre is winstgevend. Over de laatste 12 maanden bedroeg de nettowinst $1,89 miljard. De Free Cash Flow-marge bedraagt 22,8%.
+De marges liggen bewust lager.
+Het management schat dat de strategische investeringen vijf tot zes procentpunt aan operat
+
+*[Volledige tekst beschikbaar via Substack]*
