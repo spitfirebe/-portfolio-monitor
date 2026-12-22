@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 22/12/2026 | 🥇 Het Beste van De Kwaliteitsbelegger 2026 | Slegers newsletter |
 | 20/12/2026 | 🔎 MercadoLibre: Deep Dive van 35 pagina’s | Slegers newsletter |
 | 15/12/2026 | ✋ Geef me 5 (gunsten vóór G-Day) | Slegers newsletter |
 | 14/12/2026 | Een boek voor jou vandaag, en een cheque op woensdag 📗 💰 | Slegers newsletter |
@@ -6616,5 +6617,103 @@ Daarnaast bouwde MercadoLibre zijn eigen logistieke netwerk en een snelgroeiende
 MercadoLibre is winstgevend. Over de laatste 12 maanden bedroeg de nettowinst $1,89 miljard. De Free Cash Flow-marge bedraagt 22,8%.
 De marges liggen bewust lager.
 Het management schat dat de strategische investeringen vijf tot zes procentpunt aan operat
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 🥇 Het Beste van De Kwaliteitsbelegger 2026
+**Datum:** 22/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+Dit jaar schreven we 156 artikels.
+Vandaag krijg je een overzicht van Het Beste van De Kwaliteitsbelegger 2026.
+Het is een compilatie met de beste en populairste artikels van het jaar.
+🧠 Mindset & beleggerswijsheid
+De psychologie van beleggen [  ]
+Hoe moet het nu verder? [  ]
+✉️ Een brief aan mijn Partner [  ]
+Ben jij een schaap? [  ]
+Lessen uit de crash van FICO [  ]
+De test van Warren Buffett [  ]
+🏰 Leer uit deze 10 fouten [  ]
+10 Zomerboeken voor Beleggers [  ]
+Terug naar de basis [  ]
+Moeilijke tijden [  ]
+Waarom Buffett & Einstein feestvarkens zijn 🐷 (en ik ook) [  ]
+Lessen uit mijn eerste 30 jaar [  ]
+Bedankt, Warren Buffett [  ]
+Koop gewoon de hele hooiberg [  ]
+🏰 Leren van de legendes
+🎙️ Hoe je 100‑baggers vindt [  ]
+Wie is Chris Hohn? [  ]
+Heeft Terry Smith zijn verstand verloren?! [  ]
+5 Podcasts Die Tellen [  ]
+🤝 Wat ik leerde van de meester [  ]
+🎙️ Groeibeleggen zoals het hoort [  ]
+Drie interessante aandelen [  ]
+Wie is Peter Lynch? [  ]
+🎙️ De beursgeheimen van Thomas Rosseel [  ]
+🎙️ Podcast: Hoe kies je winnende aandelen? [  ]
+🧠 Het Geheim van Warren Buffett [  ]
+🧑‍🏫 Beleggingslessen & handleidingen
+De ultieme aandelenscreener [  ]
+Let op deze kwaliteitscriteria [  ]
+Een balans is zoals een bikini [  ]
+Het geheim van de kleintjes [  ]
+🚀 Het geheim van groeibeleggen [  ]
+Ons 15-stappenmodel [  ]
+Zo analyseren we een aandeel [  ]
+De beste overnamemachines [  ]
+🔎 Not So Deep Dives
+📈 Is Tesla een interessante belegging? [  ]
+Fairfax India: korting op een korting [  ]
+Momentum Group koopwaardig? [  ]
+📈 Verdient Eli Lilly een plekje in je portefeuille? [  ]
+📈 Deep Dives
+📦 Deep Dive: MercadoLibre [  ]
+✈️ HEICO: Deep Dive van 186 pagina’s [  ]
+🏦 Kopen we KKR? [  ]
+Het rode goud? [  ]
+🎯 Fair Isaac: Een analyse van 114 pagina’s (!) [  ]
+🧬 Is Novo Nordisk écht goedkoop? [  ]
+📋 Aandelenlijsten & ideeën
+🏆13 Interessante Holdings [  ]
+20 Aandelen voor het Leven [  ]
+10 Aandelen om Nooit te Verkopen [  ]
+10 Aandelen voor Altijd [  ]
+8 Aandelen die topbeleggers nu kopen [  ]
+10 Aandelen voor de komende 20 jaar [  ]
+5 Aandelen die topbeleggers nu kopen [  ]
+🛒 Ons boodschappenlijstje (Deel 2) [  ]
+🛒 Ons boodschappenlijstje (Deel 3) [  ]
+De beste koopkans in 30 jaar [  ]
+Onze top 10 aandelen van 2025 [  ]
+Top 20 aandelen voor 2026 [  ]
+🇧🇪 De 10 Belgische aandelen voor 2026 [  ]
+🇧🇪 De Bel20 [  ]
+Mijn 3 Favoriete Aandelen [  ]
+Welke van deze 7 is de volgende AMZN? 💳 [  ]
+🔎 De Beste Aandelen voor 2026 [  ]
+🇧🇪 Belgische holdings [  ]
+Waarom ik van holdings hou [  ]
+Zo bouw je een portefeuille met 10 holdings [  ]
+🛒 Best Buys (de meest interessante aandelen van de maand)
+Best Buys: januari 2026 [  ]
+Best Buys: maart 2026 [  ]
+Best Buys: mei 2026 [  ]
+Best Buys: juni 2026 [  ]
+Best Buys: juli 2026 [  ]
+Best Buys: augustus 2026 [  ]
+Best Buys: oktober 2026 [  ]
+Best Buys: november 2026 [  ]
+Best Buys: december 2026 [  ]
+💼 Onze Portefeuille
+🥂 Portefeuille Update 2026 [  ]
+🥂 Portefeuille Update 2026 Deel 2 [  ]
+🥂 On
 
 *[Volledige tekst beschikbaar via Substack]*
