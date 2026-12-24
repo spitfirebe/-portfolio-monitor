@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 24/12/2026 | 10 favoriete Living Rich-aandelen | Slegers newsletter |
 | 22/12/2026 | 🥇 Het Beste van De Kwaliteitsbelegger 2026 | Slegers newsletter |
 | 20/12/2026 | 🔎 MercadoLibre: Deep Dive van 35 pagina’s | Slegers newsletter |
 | 15/12/2026 | ✋ Geef me 5 (gunsten vóór G-Day) | Slegers newsletter |
@@ -6715,5 +6716,61 @@ Best Buys: december 2026 [  ]
 🥂 Portefeuille Update 2026 [  ]
 🥂 Portefeuille Update 2026 Deel 2 [  ]
 🥂 On
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 10 favoriete Living Rich-aandelen
+**Datum:** 24/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Belegger 👋
+2027 staat voor de deur.
+In 2027 kan je als belegger drie strategieën gebruiken:
+Getting Rich: Kwaliteitsaandelen met veel groeipotentieel.
+Staying Rich: Gevestigde kwaliteitsaandelen die nog altijd aantrekkelijk groeien.
+Living Rich: Geweldige bedrijven die een aantrekkelijk dividend betalen.
+Vandaag duiken we in 10 Living Rich-aandelen.
+Dit zijn geweldige bedrijven die jou een mooi dividend betalen, gewoon omdat je hun aandelen bezit.
+Laten we erin duiken.
+10. British American Tobacco ($BTI)
+Bedrijfsprofiel
+British American Tobacco ken je vooral van sigaretten.
+Nu bouwt het bedrijf aan een tweede, rookvrije tak.
+Denk aan vapes (Vuse), nicotinezakjes (Velo) en verhitte tabak (glo).
+De oude tak levert veel cash op. En die cash betaalt jou een dividendrendement van 5,9%.
+Waarom we het aandeel goed vinden
+Het bedrijf pakt de overstap naar rookvrij heel goed aan.
+De tak met nicotinezakjes (Modern Oral) groeide met 66% in de eerste helft van 2026.
+Sigaretten leveren nog altijd veel winst op. Zo kan het bedrijf de nieuwe producten én het dividend tegelijk betalen.
+British American Tobacco is wereldwijd de nummer één in Modern Oral, de snelst groeiende categorie.
+9. American Water Works ($AWK)
+Bedrijfsprofiel
+American Water Works brengt schoon water naar je kraan en voert het vuile water weer af.
+Het is het grootste beursgenoteerde waterbedrijf in de Verenigde Staten.
+Niemand kan zonder water. De overheid bepaalt welke prijzen het bedrijf mag vragen. Daardoor zijn de inkomsten stabiel en makkelijk te voorspellen.
+Waarom we het aandeel goed vinden
+Een natuurlijk monopolie: het is voor een concurrent te duur om een tweede waternetwerk te bouwen in de gebieden waar American Water Works actief is.
+Het bedrijf verhoogde zijn dividend met 8,2% in 2026.
+Het bedrijf verwacht dat zijn winst per aandeel (EPS) in 2027 met ongeveer 8% groeit.
+Het bedrijf mag van de toezichthouders een rendement verdienen op elke euro die het in leidingen en installaties steekt.
+Dus hoe meer het investeert, hoe meer het verdient.
+Het dividend steeg nu al 19 jaar op rij.
+8. Watsco ($WSO)
+Bedrijfsprofiel
+Watsco is de grootste verdeler van toestellen voor verwarming en airconditioning (HVAC) in Noord-Amerika.
+Waarom we het aandeel goed vinden
+De omzet bereikte in het derde kwartaal een record van €2,22 miljard, een stijging van 7%.
+Sterke wind in de rug: het aantal verkochte toestellen voor woningen groeit weer. In het derde kwartaal steeg het met 5%.
+Het dividend werd verhoogd naar €3,30 per kwartaal. Watsco betaalt al 52 jaar op rij een dividend.
+De hele HVAC-sector had het de voorbije jaren moeilijk.
+Tijdens de coronaperiode kochten veel mensen hun toestel vroeger dan gepland. En vorig jaar remden nieuwe regels voor koelmiddelen de verkoop af.
+Maar gelukkig heeft Watsco die periode achter de rug.
+Oude toestellen verslijten. En huizen hebben altijd verwarming en koeling nodig.
+Elk jaar komen er wereldwijd meer en meer airco’s bij.
+Daarom
 
 *[Volledige tekst beschikbaar via Substack]*
