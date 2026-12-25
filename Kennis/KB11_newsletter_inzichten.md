@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 25/12/2026 | 🎄 Vrolijk Kerstfeest (en een persoonlijke uitnodiging voor 2027) | Slegers newsletter |
 | 24/12/2026 | 10 favoriete Living Rich-aandelen | Slegers newsletter |
 | 22/12/2026 | 🥇 Het Beste van De Kwaliteitsbelegger 2026 | Slegers newsletter |
 | 20/12/2026 | 🔎 MercadoLibre: Deep Dive van 35 pagina’s | Slegers newsletter |
@@ -6774,3 +6775,36 @@ Elk jaar komen er wereldwijd meer en meer airco’s bij.
 Daarom
 
 *[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 🎄 Vrolijk Kerstfeest (en een persoonlijke uitnodiging voor 2027)
+**Datum:** 25/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag belegger 👋
+Langs deze weg wil ik je een heel vrolijk Kerstfeest wensen 🎄.
+Of je nu vorige week bent aangesloten bij De Kwaliteitsbelegger of al jaren meeleest: ik ben oprecht dankbaar dat je erbij bent.
+Ik wens je een rustige, warme tijd toe met je familie en dierbaren.
+Het doel? Samen gezonder én rijker worden.
+Eerder vandaag stuurde ik een persoonlijke kerstkaart naar al onze Partners.
+Partners? Dat is de groep langetermijnbeleggers met wie ik mijn volledige portefeuille met echt geld, elke aan- en verkoop en mijn volledige analyses deel.
+Ik ga je kerstavond niet vullen met een groot verkooppraatje, een aftelklok of een neppe feestdagkorting.
+Gewoon één rustige uitnodiging.
+Als De Kwaliteitsbelegger je dit jaar geholpen heeft om helderder na te denken over beleggen… en je in 2027 graag zij aan zij met mij wil beleggen… verwelkom ik je heel graag als Partner.
+Als Partner krijg je:
+Volledige toegang tot mijn portefeuille met echt geld (en elke aan- en verkoop op het moment dat ik die doe)
+Diepgaande analyses van de beste kwaliteitsbedrijven ter wereld
+Onze besloten Partner-community en directe Q&A
+Elke wekelijkse update en elk onderzoeksrapport dat we in 2027 publiceren
+En is dit niet het juiste moment? 
+Geen enkel probleem. 
+Blijf gerust de gratis artikels lezen, blijf bijleren en geniet van de feestdagen met de mensen die het belangrijkst voor je zijn.
+Vrolijk Kerstfeest!
+Met warme kerstgroeten,
+Pieter
+P.S. Geen aftelklok en geen hype. Gewoon een open deur zodra jij klaar bent om van 2027 het jaar te maken waarin we samen beleggen. Neem hier je plaats in als Partner. [  ]
+Disclaimer
+Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
