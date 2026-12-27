@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 27/12/2026 | 10 favoriete Getting Rich-aandelen | Slegers newsletter |
 | 25/12/2026 | 🎄 Vrolijk Kerstfeest (en een persoonlijke uitnodiging voor 2027) | Slegers newsletter |
 | 24/12/2026 | 10 favoriete Living Rich-aandelen | Slegers newsletter |
 | 22/12/2026 | 🥇 Het Beste van De Kwaliteitsbelegger 2026 | Slegers newsletter |
@@ -6808,3 +6809,58 @@ Pieter
 P.S. Geen aftelklok en geen hype. Gewoon een open deur zodra jij klaar bent om van 2027 het jaar te maken waarin we samen beleggen. Neem hier je plaats in als Partner. [  ]
 Disclaimer
 Als lezer van De Kwaliteitsbelegger ga je akkoord met de disclaimer. Je kan deze hier [  ] lezen.
+
+---
+
+## 10 favoriete Getting Rich-aandelen
+**Datum:** 27/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+2027 staat voor de deur.
+Wie voorbereid is, zal de vruchten plekken.
+Als we het over kwaliteitsaandelen hebben, heb je drie opties:
+Getting Rich: Kwaliteitsaandelen met veel groeipotentieel.
+Staying Rich: Gevestigde kwaliteitsaandelen die nog altijd mooi groeien.
+Living Rich: Geweldige bedrijven die een aantrekkelijk dividend betalen.
+Vandaag duiken we in de Getting Rich aandelen. 
+Dit zijn kleine bedrijven met nog heel veel groeipotentieel.
+Denk aan de bedrijven waar we bij Tiny Titans zo van houden.
+Laten we in enkele van onze 10 favoriete Getting Rich-aandelen voor 2027 duiken.
+10. Sanlorenzo ($SL)
+Bedrijfsprofiel
+Sanlorenzo bouwt luxejachten in Italië.
+Het bedrijf maakt elk jacht voor één specifieke koper. Sanlorenzo is dus niet zomaar een botenbouwer. Het is een luxemerk, een beetje zoals Ferrari op het water.
+De baas is Massimo Perotti. Hij bezit ongeveer 61% van het bedrijf. Hij heeft dus veel skin in the game.
+Waarom we het aandeel goed vinden
+Een echt luxemerk: elke jacht is maatwerk, en dat ondersteunt de prijszettingsmacht.
+Geleid door de oprichter: Massimo Perotti controleert ongeveer 61% van de aandelen.
+Het aantal superrijke mensen blijft groeien.
+9. Esquire Financial ($ESQ)
+Bedrijfsprofiel
+Esquire is een Amerikaanse bank voor advocaten.
+De bank leent geld aan advocatenkantoren en hun klanten, en bewaart hun cash veilig. De meeste banken begrijpen deze niche niet. Esquire wel.
+Het bedrijf helpt ook kleine winkels om kaartbetalingen te aanvaarden.
+In 2026 kocht Esquire een andere bank, Signature Bank of Chicago. Zo hangt het niet langer af van één type klant.
+Waarom we het aandeel goed vinden
+Een niche die de meeste banken niet begrijpen: leningen rond rechtszaken.
+Een zeer hoge winstgevendheid, jaar na jaar.
+De verwerking van betalingen geeft Esquire een tweede groeimotor die weinig kapitaal vraagt.
+8. Atmus Filtration ($ATMU)
+Bedrijfsprofiel
+Atmus Filtration maakt filters voor vrachtwagens, bussen, landbouw- en bouwmachines en andere industriële toepassingen.
+Het mooie aan dit bedrijfsmodel?
+Filters beschermen motoren en machines tegen vuil en slijtage, en moeten regelmatig worden vervangen. Daardoor komt meer dan 85% van de omzet uit de vervangingsmarkt (aftermarket).
+Atmus maakte vroeger deel uit van motorfabrikant Cummins en ging in 2023 zelfstandig naar de beurs. Het merk Fleetguard wordt al decennialang vertrouwd door grote klanten zoals Cummins, Daimler, Volvo en John Deere.
+Het bedrijf wordt geleid door CEO Stephanie Disher.
+Waarom we het aandeel goed vinden
+Sterk recurrente inkomsten: meer dan 85% van de omzet komt uit filters die steeds opnieuw moeten worden vervangen.
+Sterke cashflow en hoge rendabiliteit met een nettowinstmarge van ruim 11% en een betrouwbaar merk (Fleetguard).
+Nieuwe groeimarkten via overnames zoals Koch Filter (luchtfiltratie voor datacenters, ziekenhuizen en industriële gebouwen), tegen een nog steeds redelijke waardering.
+7. MIPS ($MIPS)
+Bedrijfsprofiel
+Oo
+
+*[Volledige tekst beschikbaar via Substack]*
