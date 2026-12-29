@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 29/12/2026 | 10 Beleggingslessen uit 2026 | Slegers newsletter |
 | 27/12/2026 | 10 favoriete Getting Rich-aandelen | Slegers newsletter |
 | 25/12/2026 | 🎄 Vrolijk Kerstfeest (en een persoonlijke uitnodiging voor 2027) | Slegers newsletter |
 | 24/12/2026 | 10 favoriete Living Rich-aandelen | Slegers newsletter |
@@ -6862,5 +6863,63 @@ Nieuwe groeimarkten via overnames zoals Koch Filter (luchtfiltratie voor datacen
 7. MIPS ($MIPS)
 Bedrijfsprofiel
 Oo
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 10 Beleggingslessen uit 2026
+**Datum:** 29/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+2026 was een interessant jaar.
+Zoals je weet, moet je in het leven altijd blijven leren.
+Je moet een boek zijn waar twee benen uitsteken, zoals Charlie Munger zei.
+Dit jaar las ik 94 boeken (en 284 sinds ik in 2024 begon te tellen).
+Wil je deze leeslijst ontvangen? Stuur mij dan zeker een mailtje of antwoord op deze mail.
+Een interessant jaar
+2026 was een heel interessant jaar voor beleggers.
+Het was ook een uitdagend jaar.
+De hele markt stond in het teken van Artificial Intelligence.
+Bedrijven zoals SpaceX en Anthropic maakten daar gebruik van met hun IPO (beursgang).
+Veel van hun werknemers werden er ongelooflijk rijk mee.
+Dat merkte ik toen ik recent in San Francisco was met mijn vriend Bertrand van App Economy Insights: [  ]
+Een interessant cijfer?
+Dit deelde Sam Parr:
+Aan het begin van het jaar zagen we deze grafiek:
+De voorbije maanden herstelden kwaliteitsaandelen sterk.
+Onthoud altijd: als je in een bedrijf belegt, ben je eigenaar van dat bedrijf.
+Daarom is het zo belangrijk om de cashflow van je portefeuille voortdurend op te volgen.
+Zo ziet dat eruit voor onze portefeuille:
+En zo ziet de toekomst er volgens mij uit (inclusief nieuwe stortingen in de portefeuille):
+Laten we nu in enkele interessante beleggingsinzichten uit 2026 duiken.
+1. De waarderingen daalden
+Veel bedrijven zagen hun winst sterk groeien. Daardoor noteert de S&P 500 nu tegen een Forward P/E van 19,0x.
+Dat is nog altijd duurder dan het gemiddelde van de voorbije 30 jaar, maar het ziet er redelijk uit.
+Onze portefeuille noteert vandaag tegen een Forward P/E van 18,0x (terwijl we betere bedrijven bezitten dan de index).
+2. Alles is AI
+De markt staat in het teken van Artificial Intelligence.
+Meer dan 50% (53,2%) van de S&P 500 bestaat uit bedrijven die blootgesteld zijn aan AI.
+Investeren bedrijven te veel in AI? Dan kan dat gevaarlijk zijn voor de hangmatbelegger.
+Kijk hieronder maar eens hoe alles is gelinkt aan Nvidia:
+3. Tijd in de markt > de markt timen
+De markt timen is een spel voor dwazen.
+Markttimers hebben maar één nut: ze laten waarzeggers er goed uitzien.
+Zoals je in de grafiek hieronder ziet, doe je het zelfs iets beter dan de markt als je belegt op recordhoogtes:
+4. De winstmarges staan op een recordhoogte
+In de voorbije 20 jaar had het gemiddelde bedrijf in de index nooit een hogere winstmarge dan vandaag.
+Bedrijven hebben tegenwoordig steeds minder kapitaal nodig.
+5. Het consumentenvertrouwen is laag
+Het consumentenvertrouwen is momenteel laag.
+Zoals we weten, loont het om bang te zijn wanneer anderen hebzuchtig zijn, en hebzuchtig wanneer anderen bang zijn.
+6. De index is geconcentreerder dan ooit
+De 10 grootste bedrijven zijn nu goed voor 41% van de S&P 500 (samen €26,8 biljoen waard).
+In 1985, 1995, 2005 en 2015 was dat maar ongeveer 20%.
+Beleg je in de index? Dan beleg je steeds meer in een handvol techreuzen.
+7. De Magnificent 7 blijft presteren
+De grote techbedrijven hebben niet alleen een hogere waardering
 
 *[Volledige tekst beschikbaar via Substack]*
