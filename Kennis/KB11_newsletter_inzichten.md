@@ -129,6 +129,8 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 31/12/2026 | 🥂 Onze Portefeuille in 2027 | Slegers newsletter |
+| 31/12/2026 | Mijn 10 favoriete aandelen | Slegers newsletter |
 | 29/12/2026 | 10 Beleggingslessen uit 2026 | Slegers newsletter |
 | 27/12/2026 | 10 favoriete Getting Rich-aandelen | Slegers newsletter |
 | 25/12/2026 | 🎄 Vrolijk Kerstfeest (en een persoonlijke uitnodiging voor 2027) | Slegers newsletter |
@@ -6921,5 +6923,139 @@ In 1985, 1995, 2005 en 2015 was dat maar ongeveer 20%.
 Beleg je in de index? Dan beleg je steeds meer in een handvol techreuzen.
 7. De Magnificent 7 blijft presteren
 De grote techbedrijven hebben niet alleen een hogere waardering
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## Mijn 10 favoriete aandelen
+**Datum:** 31/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag Partner 👋
+2027 staat voor de deur.
+Grofweg heb je drie opties:
+Getting Rich: Kwaliteitsaandelen met veel groeipotentieel.
+Staying Rich: Gevestigde kwaliteitsaandelen die nog altijd mooi groeien.
+Living Rich: Geweldige bedrijven die een aantrekkelijk dividend betalen.
+Vandaag duiken we in 10 Staying Rich-aandelen.
+Ready. Set. Go!
+10. Ameriprise Financial ($AMP)
+Bedrijfsprofiel
+Ameriprise helpt Amerikanen hun geld te beheren.
+Het bedrijf doet dat via een groot netwerk van financieel adviseurs. Het bezit ook een beleggingshuis: Columbia Threadneedle.
+In totaal beheert Ameriprise €1,78 biljoen van zijn klanten.
+Waarom we het aandeel goed vinden
+Een zeer bekwaam management met een heel lang trackrecord.
+Zeer hoge winstgevendheid (aangepaste operationele return on equity: 55,3%).
+Een echte kannibaal: het verwaterde aantal aandelen daalde de voorbije 10 jaar met 44%.
+9. Visa ($V)
+Bedrijfsprofiel
+Moet dit bedrijf nog voorgesteld worden?
+Visa en Mastercard verwerken het grootste deel van alle kaartbetalingen ter wereld.
+Visa geeft jou je kaart niet. Dat doet je bank. Maar elke keer als je ermee betaalt, verdient Visa een kleine vergoeding.
+2026 was een recordjaar voor het bedrijf.
+Waarom we het aandeel goed vinden
+Eén van de sterkste netwerkeffecten ter wereld.
+Het bedrijf domineert samen met Mastercard de hele sector.
+Het is bijna onmogelijk geworden om met Visa te concurreren.
+8. Kinsale Capital ($KNSL)
+Bedrijfsprofiel
+Kinsale is een verzekeraar voor risico’s die andere verzekeraars niet willen dekken.
+Denk aan een nieuw restaurant, een bouwwerf of een ongewoon bedrijf.
+Kinsale is kieskeurig.
+Zijn de prijzen te laag? Dan verkoopt het bedrijf liever minder verzekeringen dan slechte risico’s te nemen.
+Oprichter Michael Kehoe leidt Kinsale.
+Waarom we het aandeel goed vinden
+Eén van de meest winstgevende verzekeraars ter wereld.
+Mike Kehoe richtte het bedrijf op en is nog altijd CEO.
+Kinsale Capital wil de komende jaren met 10% tot 15% per jaar groeien.
+7. S&P Global ($SPGI)
+Bedrijfsprofiel
+Wil een bedrijf of land geld lenen? Dan willen beleggers weten: betalen ze het terug?
+S&P Global en Moody’s geven het antwoord met een score, zoals AAA.
+S&P Global bezit ook de bekende S&P 500-index en verkoopt data en onderzoek aan beleggers.
+In 2026 splitste het bedrijf zijn tak met autodata, Mobility, af in een apart bedrijf.
+Waarom we het aandeel goed vinden
+Een tolpoort op de wereldwijde schuldenmarkten.
+Het S&P 500-merk is onvervangbaar: indexfondsen en ETF’s die de index volgen, betalen S&P Global.
+Een asset-light bedrijf met pricing power dat nog tientallen jaren kan blijven groeien als een sneeuwbal.
+6. Fairfax Financial ($FFH)
+Bedrijfsprofiel
+Fairfax is een Canadese verzekeraar onder leiding van Prem Watsa.
+Veel mensen noemen hem de Warren Buffett van Canada.
+Klanten betalen hun verzekering vooraf, lang voordat het bedrijf schadeclaims uitbetaalt. Fairfax belegt dat geld op lange termijn.
+Het doel: de waarde van elk aandeel op
+
+*[Volledige tekst beschikbaar via Substack]*
+
+
+---
+
+## 🥂 Onze Portefeuille in 2027
+**Datum:** 31/12/2026
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag belegger 👋
+Eerst en vooral: de allerbeste wensen voor 2027.
+2026 was een gek jaar.
+Sinds de lancering op 1 oktober 2023 heeft de Portefeuille €263.047 winst geboekt.
+Maar vergeet niet dat je ALTIJD belegt met een langetermijnvisie.
+Laten we samen vooruitblikken naar beursjaar 2027.
+Onze Portefeuille
+Hier is dé essentie van onze portefeuille:
+✅ We bezitten 22 fantastische bedrijven
+✅ De intrinsieke waarde zou met 13,6% moeten stijgen in 2027
+✅ Onze Portefeuille genereert €82.100,11 aan Free Cash Flow per jaar (tegenover €11.985,0 in 2016)
+✅ Onze Portefeuille was nog nooit zo goedkoop als vandaag
+✅ Het verwachte rendement is nog nooit zo hoog geweest als vandaag
+Als je dit leest…
+Is het dan gek dat ik enthousiast ben over het nieuwe jaar?
+We beleggen in de beste bedrijven ter wereld.
+En hoewel beurskoersen volatiel kunnen zijn, blijven onze bedrijven jaar na jaar in waarde stijgen.
+Fundamentals
+Als we de fundamentals van onze Portefeuille vergelijken met die van de S&P 500, krijgen we het volgende:
+Onze bedrijven scoren op vrijwel alle vlakken beter én zijn goedkoper dan de markt.
+Dat is exact wat je wil zien als belegger.
+We bezitten bedrijven die fundamenteel veel beter zijn dan de markt, en de markt lijkt dat (nog) niet te zien.
+Onze bedrijven zagen hun waarde sinds 2015 gemiddeld met +19,7% per jaar groeien.
+Niet slecht! De beurskoersen zouden vanzelf moeten volgen..
+Als je het vergelijkt met de S&P 500, zie je dat onze bedrijven veel meer waarde hebben gecreëerd:
+Hoeveel geld verdienen we?
+Momenteel bezitten we 18 bedrijven voor een totaalbedrag van €1,47 miljoen*.
+Een eenvoudige manier om te berekenen hoeveel geld elk bedrijf ons oplevert?
+Wat elk bedrijf jaarlijks voor ons oplevert = Aantal aandelen die je bezit * Free Cash Flow per aandeel
+Als voorbeeld: wij bezitten 180 aandelen Visa. Visa zal naar verwachting in 2027 een Free Cash Flow per aandeel van €11,1 genereren.
+Wat elk bedrijf jaarlijks voor ons oplevert = Aantal aandelen die je bezit * Free Cash Flow per aandeel
+
+Wat Visa ons oplevert= 180 * €11,1 = €1.998
+Dit betekent dat Visa ons elk jaar maar liefst €1.998 aan cash oplevert!
+Als we deze berekeningen voor de hele Portefeuille doen, zal je zien dat onze Portefeuille een Free Cash Flow van €82.100,11 per jaar genereert.
+Dit is gelijk aan:
+€6.841,7 per maand
+€1.578,8 per week
+€224,9 per dag
+€9,4 per uur
+€0,16 per minuut
+Ik slaap gemiddeld 7 uur per nacht. In die tijd verdient onze Portefeuille €65,8.
+Elke keer je opstaat, word je dus rijker wakker dan de dag ervoor.
+Wat nog beter voelt?
+De groei van de Free Cash Flow van onze portefeuille:
+En het beste? Dit cijfer blijft stijgen.
+Ik verwacht een Free Cash Flow van meer dan €100.000 tegen 2027.
+Het ultieme doel? Onze Portefeuille die elke minuut €1 Free Cash Flow oplevert.
+Dit zou resulteren in:
+€60 per uur
+€1.440 per dag
+€10.080 per week
+€43.200 per maand
+€525.600 per jaar
+Het is geen vraag OF we dit halen.
+De vraag is WANNEER.
+Maar het gaat nog w
 
 *[Volledige tekst beschikbaar via Substack]*
