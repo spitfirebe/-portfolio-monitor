@@ -129,6 +129,7 @@ Buffett: "Soms is de beste investering je eigen aandelen."
 ## Update-log
 | Datum | Onderwerp | Bron |
 |-------|-----------|------|
+| 01/01/2027 | 🎉 Wat Brengt Beursjaar 2027? | Slegers newsletter |
 | 31/12/2026 | 🥂 Onze Portefeuille in 2027 | Slegers newsletter |
 | 31/12/2026 | Mijn 10 favoriete aandelen | Slegers newsletter |
 | 29/12/2026 | 10 Beleggingslessen uit 2026 | Slegers newsletter |
@@ -7057,5 +7058,64 @@ Dit zou resulteren in:
 Het is geen vraag OF we dit halen.
 De vraag is WANNEER.
 Maar het gaat nog w
+
+*[Volledige tekst beschikbaar via Substack]*
+
+---
+
+## 🎉 Wat Brengt Beursjaar 2027?
+**Datum:** 01/01/2027
+**Bron:** De Kwaliteitsbelegger (Pieter Slegers)
+
+View this post on the web at 
+
+Dag belegger 👋
+Eerst en vooral: 🎉 Mijn beste wensen voor 2027.
+Laat het een jaar zijn vol geluk, liefde en goede beleggingen.
+2025 was een superjaar voor De Kwaliteitsbelegger:
+📈De bedrijven in onze portefeuille deden het goed
+📚 Ik las 104 boeken om jullie zo goed mogelijk bij te staan
+🌍 De nieuwsbrief (Engels + Nederlands) heeft in totaal meer dan 1,5 miljoen (!) volgers👀 Onze artikels werden meer dan 30 miljoen keer gelezen
+Maar wat zal beursjaar 2027 brengen?
+Wel… Het enige wat ik weet is dat de beurs zal fluctueren.
+Niemand kan voorspellen wat de markt zal doen.
+Daarom is het belangrijk dat je periodiek blijft beleggen in wondermooie bedrijven.
+Je kan dit doen aan de hand van drie eenvoudige stappen:
+Koop geweldige bedrijven
+Geleid door uitstekende managers
+Tegen lage waarderingsniveaus
+Onze Strategie In 2027
+In 2027 gaan we beleggen in bedrijven die voldoen aan volgende 6 kenmerken:
+Competitief voordeel: Een sterke moat beschermt tegen concurrenten.
+Betrouwbaar management: Een CEO die zelf belegt in zijn eigen bedrijf.
+Gezonde balans: Financiële stabiliteit om economische stormen te doorstaan.
+Efficiëntie: Groei zonder steeds meer kapitaal nodig te hebben.
+Slimme groei: Hoge winstgevendheid en slimme herinvesteringen.
+Faire waardering: We kopen deze bedrijven zonder te veel te betalen.
+Wat Te Verwachten In 2027
+Ik maak geen beloftes. Niemand weet wat de beurs dit jaar zal doen.
+Wat ik wél weet is dat ik oprecht geloof in de strategie die ik gebruik.
+Al mijn belegbaar vermogen zit belegd in de portefeuille.
+Terwijl Wall Street zich stort op kwartaalcijfers en dagelijks nieuws, richt jij je op de lange termijn.
+Het is de sleutel tot succes op de beurs.
+Hoe Bouw Je Een Portefeuille?
+Mijn doel is eenvoudig: een portfolio bouwen die voor financiële zekerheid zorgt voor mij en mijn familie.
+Ik wil me nooit nog zorgen hoeven te maken om geld.
+En hoe doen we het tot dusver?
+Sinds de start in oktober 2023 steeg onze portefeuille met €233.379,8.
+Het doel? Een rendement van meer dan 10% per jaar op lange termijn.
+Dit zou betekenen dat je elke 7 jaar je geld verdubbelt wanneer dit lukt.
+Onze Portefeuille
+Toegang tot mijn persoonlijke portfolio is exclusief voorbehouden aan abonnees.
+Mijn aandelenportfolio is mijn levenswerk en ik wil het niet zomaar met iedereen delen.
+Al mijn belegbaar vermogen zit in de portefeuille.
+In het Engels is er een bekend gezegde: ‘To put your money where your mouth is’. Hier geloof ik rotsvast in.
+Sommige fondsbeheerders beheren miljoenen euro’s maar beleggen niets in het fonds dat ze beheren.
+Dat is compleet fout als je het mij vraagt.
+Ik wil ook niet gaan eten in een restaurant waarin de chef zijn eigen creaties niet uitprobeert.
+Als ik schrijf over een aandeel naar jou dan moet ik er rotsvast in geloven.
+Voor mij is het dan ook heel vanzelfsprekend dat ik zelf beleg in deze bedrijven.
+Op deze manier liggen de belangen van jou en die van mezelf op eenzelfde lijn.
+Vandaag kan je het jaar start
 
 *[Volledige tekst beschikbaar via Substack]*
